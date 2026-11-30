@@ -50,10 +50,10 @@ name = "add_docstrings"
 [dependency-groups]
 dev = [
     "covdefaults==2.3.0",
-    "coverage==7.16.2",
-    "mypy==2.4.0",
-    "pytest==9.1.1",
-    "prek==0.5.7",
+    "coverage==7.17.0",
+    "mypy==2.4.1",
+    "pytest==9.2.0",
+    "prek==0.5.9",
     "black",
 ]
 
