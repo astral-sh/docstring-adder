@@ -84,7 +84,7 @@ repos:
       - id: ruff-format
         priority: 3
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: 3d5db9d8520eed06d2717bd6f5d9bc1383faddb2 # frozen: v0.0.114
+    rev: 2ec9a1f692030a9bb79cb0c26b567929ff68c7ec # frozen: v0.0.115
     hooks:
       - id: ty
         args: [--fix]
