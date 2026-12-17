@@ -66,6 +66,14 @@
       schedule: ["before 4am on Monday"],
     },
     {
+      // coverage 7.17 dropped support for Python 3.10, which we still need
+      // for some typeshed branches. Remove this rule when we drop support
+      // for Python 3.10.
+      matchManagers: ["pep621"],
+      matchPackageNames: ["coverage"],
+      enabled: false,
+    },
+    {
       groupName: "ty",
       matchManagers: ["pre-commit"],
       matchPackageNames: ["astral-sh/ty-pre-commit"],
